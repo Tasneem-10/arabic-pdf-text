@@ -152,8 +152,8 @@ sudo apt install tesseract-ocr tesseract-ocr-ara
 **الاستخدام:**
 
 ```bash
-python arabic_pdf_text.py محاضرة.pdf -o محاضرة.txt
-python arabic_pdf_text.py ممسوح.pdf --ocr always --dpi 400
+python arabic_pdf_text.py lecture.pdf -o lecture.txt
+python arabic_pdf_text.py scan.pdf --ocr always --dpi 400
 ```
 
 **بعد الاستخراج** تُنظَّف النتيجة من علامات الاتجاه الخفية، وتُحوَّل الحروف
