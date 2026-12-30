@@ -17,8 +17,8 @@ your machine.
 
 ## Measured on real PDFs
 
-* **Text layer, 46 pages** (an Arabic Wikipedia article exported to PDF):
-  46 pages converted in **0.39 s**, 79,080 Arabic letters, OCR not needed.
+* **Text-layer PDF, 46 pages** (an Arabic Wikipedia article exported to PDF):
+  converted in **0.39 s**, 79,080 Arabic letters, no OCR needed.
 * **Scanned, 52 pages** (an Arabic journal article from archive.org, ~200 dpi
   page images, no text layer at all): every page detected as a scan and OCR'd
   automatically at about **5.5 s per page**.
