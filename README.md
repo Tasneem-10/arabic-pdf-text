@@ -94,6 +94,26 @@ invisible bidi and zero-width characters removed, Arabic presentation forms
 (`ﻻ`, `ﻣ`, …) turned into ordinary letters with NFKC, tatweel dropped, wrapped
 lines re-joined, hyphen splits repaired, letter-free noise lines dropped.
 
+## Tests
+
+41 standard-library `unittest` tests, nothing to install:
+
+```bash
+python -m unittest -v
+```
+
+```
+Ran 41 tests in 0.391s
+
+OK
+```
+
+They assert exact output for the text helpers (invisible bidi and zero-width
+characters, tatweel, presentation forms, right-to-left word order, word boxes
+that nearly touch, paragraph re-joining, page selection, mojibake detection),
+and the last class runs the CLI on a PDF it generates. Tesseract is not needed:
+OCR is switched off for that run.
+
 ## Known limitations
 
 * OCR makes letter errors on scans: a few per line on a good 300 dpi scan, more
